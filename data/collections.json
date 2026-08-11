@@ -1,0 +1,45 @@
+{
+  "heading": "Our expertly crafted collections...",
+  "collections": [
+    {
+      "id": "solos",
+      "name": "Exclusively Solos tours",
+      "tagline": "Tours for solo travellers with no single supplement...",
+      "offer": "Save up to £200 per person",
+      "image": "/images/dest-srilanka.jpg",
+      "href": "/tour-types/exclusively-solos"
+    },
+    {
+      "id": "classic",
+      "name": "Classic tours",
+      "tagline": "Discover a country's scenery, culture and sights on a classic escorted tour.",
+      "offer": "Save up to £250 per person",
+      "image": "/images/dest-china.jpg",
+      "href": "/tour-types/classic-tours"
+    },
+    {
+      "id": "private",
+      "name": "Private tours",
+      "tagline": "Private Tours to India, China, Sri Lanka, Kenya, Borneo and Vietnam & Cambodia.",
+      "offer": "Save up to £200 per person",
+      "image": "/images/dest-india.jpg",
+      "href": "/tour-types/private-tours"
+    },
+    {
+      "id": "cruise",
+      "name": "Cruise tours",
+      "tagline": "Unforgettable cruise experiences combined with escorted land tours.",
+      "offer": "Save up to £250 per person",
+      "image": "/images/dest-australia.jpg",
+      "href": "/tour-types/cruise-tours"
+    },
+    {
+      "id": "rail",
+      "name": "Rail tours",
+      "tagline": "Scenic rail adventures through some of the world's most beautiful landscapes.",
+      "offer": "Save up to £200 per person",
+      "image": "/images/dest-japan.jpg",
+      "href": "/tour-types/rail-tours"
+    }
+  ]
+}
