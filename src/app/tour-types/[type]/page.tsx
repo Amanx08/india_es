@@ -28,7 +28,7 @@ export default async function TourTypePage({ params }: PageProps) {
 
       <main className="flex-1">
         
-          <section className="relative overflow-hidden bg-black text-white m-5 rounded-[20px]" style={{ minHeight: 520 }}>
+          <section className="flex items-center relative overflow-hidden bg-black text-white m-5 rounded-[20px]" style={{ minHeight: 520 }}>
                   <Image
                     src="/images/hero-bg.jpg"
                     alt="Destinations"

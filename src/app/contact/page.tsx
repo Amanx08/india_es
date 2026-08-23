@@ -18,7 +18,7 @@ export default function ContactPage() {
 
       <main className="flex-1">
 
-        <section className="relative overflow-hidden bg-black text-white m-5 rounded-[20px] w-full" style={{ minHeight: 620 }}>
+        <section className="flex items-center relative overflow-hidden bg-black text-white m-5 rounded-[20px] w-full" style={{ minHeight: 420 }}>
           <Image
             src="/images/hero-bg.jpg"
             alt="About India Escapes"

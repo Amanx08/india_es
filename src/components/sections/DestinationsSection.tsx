@@ -17,8 +17,8 @@ export default function DestinationsSection() {
   const row2 = destinations.slice(3, 6);
 
   return (
-    <section className="py-12 lg:py-16 bg-white">
-      <div className="fw-container-custom ">
+    <section className="py-12 lg:py-16 bg-white ">
+      <div className="fw-container-custom d-flex align-items-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

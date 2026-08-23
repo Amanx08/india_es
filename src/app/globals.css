@@ -279,3 +279,35 @@
   margin-bottom: 10px;
   line-height: 1.2;
 }
+
+.cs-searchform-mb{
+  display: none;
+}
+
+.cs-hero-section { 
+  height: 650px;
+  min-height: 600px
+   
+}
+
+@media screen and (max-width: 768px){
+
+.cs-section-heading {
+font-size: 28px;
+
+}
+
+  .cs-form-container{
+  display:none;
+}
+
+.cs-searchform-mb{
+  display: block;
+}
+.cs-hero-section { 
+  height: 350px;
+  min-height: 300px
+   
+}
+}
+

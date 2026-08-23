@@ -62,7 +62,7 @@ export default function AboutUsPage() {
       <Header />
 
       <main className="flex-1">
-        <section className="relative overflow-hidden bg-black text-white m-5 rounded-[20px]" style={{ minHeight: 620 }}>
+        <section className="flex items-center relative overflow-hidden bg-black text-white m-5 rounded-[20px]" style={{ minHeight: 620 }}>
           <Image
             src="/images/hero-bg.jpg"
             alt="About India Escapes"

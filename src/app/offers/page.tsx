@@ -55,7 +55,7 @@ export default function OffersPage() {
       <Header />
 
       <main className="flex-1">
-        <section className="relative overflow-hidden bg-black text-white m-5 rounded-[20px]" style={{ minHeight: 520 }}>
+        <section className="relative overflow-hidden bg-black text-white m-5 rounded-[20px] flex items-center" style={{ minHeight: 420 }}>
           <Image
             src="/images/hero-bg.jpg"
             alt="Special offers"
